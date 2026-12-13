@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="176" viewBox="0 0 920 176" role="img" aria-labelledby="title">
+  <title id="title">Control + Option + V types Hello, VM! from the Mac clipboard into noVNC</title>
+  <rect width="920" height="176" rx="16" fill="#111c2c"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <g fill="#1d2e45" stroke="#3a5069">
+      <rect x="32" y="30" width="226" height="116" rx="12"/>
+      <rect x="662" y="30" width="226" height="116" rx="12"/>
+      <path d="M32 76H258M662 76H888"/>
+    </g>
+    <g fill="none" stroke="#82e5c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M58 47h-4v17h15V47h-4M58 45h7v5h-7zM58 55h7m-7 4h4"/>
+      <rect x="683" y="46" width="20" height="13" rx="2"/>
+      <path d="M693 59v4m-5 0h10M280 88h38l-7-7m7 7-7 7M602 88h38l-7-7m7 7-7 7"/>
+    </g>
+    <g fill="#d1def0" font-size="18" font-weight="500">
+      <text x="81" y="60">Mac clipboard</text>
+      <text x="715" y="60">noVNC session</text>
+    </g>
+    <g fill="#ffffff" font-family="Menlo, Consolas, monospace" font-size="25">
+      <text x="53" y="119">Hello, VM!</text>
+      <text x="683" y="119">Hello, VM!</text>
+    </g>
+    <rect x="839" y="96" width="3" height="28" fill="#82e5c8"/>
+    <g fill="#9cb0cb">
+      <rect x="340" y="63" width="82" height="57" rx="9"/>
+      <rect x="432" y="63" width="82" height="57" rx="9"/>
+      <rect x="524" y="63" width="56" height="57" rx="9" fill="#3da68a"/>
+    </g>
+    <g fill="#f5f8fc">
+      <rect x="340" y="56" width="82" height="57" rx="9"/>
+      <rect x="432" y="56" width="82" height="57" rx="9"/>
+      <rect x="524" y="56" width="56" height="57" rx="9" fill="#82e5c8"/>
+    </g>
+    <g text-anchor="middle" fill="#111c2c" font-weight="600" font-size="17">
+      <text x="381" y="91">Control</text>
+      <text x="473" y="91">Option</text>
+      <text x="552" y="93" font-size="24">V</text>
+    </g>
+  </g>
+</svg>
